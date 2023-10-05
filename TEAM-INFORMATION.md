@@ -9,7 +9,7 @@
 * Email: 01fe23bec271@kletech.ac.in
 * Interests: E&C
 * Special skills: cricket
-* GitHub: https://GitHub.com/satishburud
+* GitHub :https://GitHub.com/satishburud
 
 
 ***
