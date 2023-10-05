@@ -6,10 +6,10 @@
 
 * Name: Satish Burud 
 * Address: nandgaon road (SMR college near) athani, Brlagavi dist
-* Email: Your Email
-* Interests: Your interests
-* Special skills: Your skills
-* GitHub: 
-* LinkedIn:  Link profile URL
+* Email: 01fe23bec271@kletech.ac.in
+* Interests: E&C
+* Special skills: cricket
+* GitHub: https://GitHub.com/satishburud
+
 
 ***
