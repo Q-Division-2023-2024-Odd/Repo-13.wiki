@@ -1,6 +1,6 @@
 # **Bio Data**
 
-## **Student 2**:
+## **Student 4**:
 * Image: 
 ![image](https://github.com/Q-Division-2023-2024-Odd/Repo-13/assets/146152086/8cb09b07-100b-4e15-8cc5-ef7378a09876)
 
