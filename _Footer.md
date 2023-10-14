@@ -7,7 +7,7 @@
 * Email: 01fe23bcs269@kletech.ac.in
 * Interests: Cricket, Reading Novels And Autobiography
 * Special skills: none
-* GitHub: https:GitHub.com/Abhishekreddy
+* GitHub: https:GitHub.com/AbhishekReddyHP
 
 
 ***
