@@ -1,13 +1,12 @@
 # **Bio Data**
 
-## **Student 1**:
+## **Student 3 **:
 * Image: Link URL
-* Name: Your name
-* Address: Your Address
-* Email: Your Email
-* Interests: Your interests
-* Special skills: Your skills
+* Name: Chinmayi P Hosur
+* Address: SBI Colony, Dharwad
+* Email: 01fe23bcs262@kletech.ac.in
+* Interests: Dancing, Singing, and reading novels
+* Special skills: none
 * GitHub: Link profile URL
-* LinkedIn:  Link profile URL
 
 ***
