@@ -1,6 +1,6 @@
 # **Bio Data**
 
-## **Student 4**:
+## **Student 2**:
 * Image: Link URL
 * Name: Anuja Hanamagoudar
 * Address: C/O: Shivaprakash Hanamagoudar,13,Near School Timmapur, Timmapur Bagalkot-587118
