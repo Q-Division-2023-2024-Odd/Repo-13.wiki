@@ -7,6 +7,6 @@
 * Email: 01fe23bcs262@kletech.ac.in
 * Interests: Dancing, Singing, and reading novels
 * Special skills: none
-* GitHub: hptts://GitHub.com/ChinmayiPHosur
+* GitHub: https://GitHub.com/ChinmayiPHosur
 
 ***
