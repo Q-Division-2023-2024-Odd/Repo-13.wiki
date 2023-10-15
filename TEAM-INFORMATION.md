@@ -1,8 +1,8 @@
 # **Bio Data**
 
 ## **Student 1**:
-* Image: 
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-13/assets/146152086/d0740a06-3086-440b-83f5-6f288c464595)
+* Image:
+![image](https://github.com/Q-Division-2023-2024-Odd/Repo-13/assets/146189912/ce83897f-bfa0-4f48-99bb-7f61e90545da)
 
 * Name: Satish Burud 
 * Address: nandgaon road (SMR college near) athani, Belagavi dist
