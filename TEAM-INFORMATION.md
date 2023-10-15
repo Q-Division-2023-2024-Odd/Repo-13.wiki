@@ -8,7 +8,7 @@
 * Address: nandgaon road (SMR college near) athani, Belagavi dist
 * Email: 01fe23bec271@kletech.ac.in
 * Interests: Cricket, volleyball, books reading 
-* Special skills: cricket
+* Special skills: none 
 * GitHub :https://GitHub.com/satishburud
 
 
