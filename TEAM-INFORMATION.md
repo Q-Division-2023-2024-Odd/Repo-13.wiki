@@ -59,6 +59,7 @@
 * Interests: Videography, Watching Films 
 * Special skills: Editing.. 
 * GitHub: https://github.com/Shivanand-hulikatti
+* Linkedin: https://www.linkedin.com/in/shivanand-hulikatti-260174296
 
 
 ***
