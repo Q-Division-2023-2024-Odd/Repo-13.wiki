@@ -38,7 +38,7 @@
 * GitHub: https://GitHub.com/Anujahanamagoudar
 
 ***
-## **Student 3**:
+## **Student 4**:
 * Image:
 ![image](https://github.com/Q-Division-2023-2024-Odd/Repo-13/assets/146189912/55479db8-ee31-4786-86a2-518f2110df42)
 )
