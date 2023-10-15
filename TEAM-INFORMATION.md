@@ -49,3 +49,16 @@
 * GitHub: https://GitHub.com/AbhishekReddyHP
 
 ***
+## **Student 5**:
+* Image:
+![image](https://github.com/Q-Division-2023-2024-Odd/Repo-13/assets/146189912/decbd99d-eb5e-43f8-9488-fe6bce4a8c0f)
+
+* Name: Shivanand B Hulikatti 
+* Address: Tigadolli, Kittur, Belgaum
+* Email: 01fe23bcs268@kletech.ac.in
+* Interests: Videography, Watching Films 
+* Special skills: Editing.. 
+* GitHub: https://github.com/Shivanand-hulikatti
+
+
+***
